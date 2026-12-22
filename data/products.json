@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "name": "MacBook Air M4",
+    "category": "Laptop",
+    "price": 1199,
+    "stock": 12
+  },
+  {
+    "id": 102,
+    "name": "Samsung Galaxy S25",
+    "category": "Smartphone",
+    "price": 899,
+    "stock": 8
+  },
+  {
+    "id": 103,
+    "name": "Sony WH-1000XM5",
+    "category": "Headphones",
+    "price": 299,
+    "stock": 0
+  }
+]

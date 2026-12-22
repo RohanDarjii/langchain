@@ -1,0 +1,18 @@
+[
+  {
+    "id": 201,
+    "name": "Daniel Weber",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "salary": 65000,
+    "available": true
+  },
+  {
+    "id": 202,
+    "name": "Lisa Brown",
+    "department": "Marketing",
+    "role": "Marketing Manager",
+    "salary": 58000,
+    "available": false
+  }
+]

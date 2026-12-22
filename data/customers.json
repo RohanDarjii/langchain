@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "location": "Berlin",
+    "membership": "Premium",
+    "loyaltyPoints": 250
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "location": "Munich",
+    "membership": "Standard",
+    "loyaltyPoints": 120
+  },
+  {
+    "id": 3,
+    "name": "Alex Müller",
+    "location": "Koblenz",
+    "membership": "Premium",
+    "loyaltyPoints": 500
+  }
+]

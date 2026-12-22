@@ -1,0 +1,20 @@
+[
+  {
+    "city": "Koblenz",
+    "temperature": 8,
+    "condition": "Cloudy",
+    "humidity": 75
+  },
+  {
+    "city": "Berlin",
+    "temperature": 5,
+    "condition": "Rainy",
+    "humidity": 85
+  },
+  {
+    "city": "Munich",
+    "temperature": 2,
+    "condition": "Snowy",
+    "humidity": 65
+  }
+]

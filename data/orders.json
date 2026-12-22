@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1001,
+    "customerId": 1,
+    "productId": 101,
+    "quantity": 1,
+    "total": 1199,
+    "status": "Delivered"
+  },
+  {
+    "id": 1002,
+    "customerId": 2,
+    "productId": 102,
+    "quantity": 1,
+    "total": 899,
+    "status": "Shipped"
+  },
+  {
+    "id": 1003,
+    "customerId": 3,
+    "productId": 103,
+    "quantity": 2,
+    "total": 598,
+    "status": "Pending"
+  }
+]
